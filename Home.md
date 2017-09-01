@@ -16,8 +16,8 @@ libzookeeper, protobuf-c, libevent
 
 
 ## 运行原理
-1.服务器通过zookeeper在注册中心维护服务器地址以及服务的基本配置来实现自动发现的功能
-2.服务模块(provider)配置将节点注册 zookeeper的注册中心，
+1. 服务器通过zookeeper在注册中心维护服务器地址以及服务的基本配置来实现自动发现的功能
+2. 服务模块(provider)配置将节点注册 zookeeper的注册中心，
 服务模块配置将节点注册后每台调用方(consumer)的agent服务就会发现服务的配置信息并且建立tcp连接
 ```sh
 ## 配置文件
@@ -34,8 +34,8 @@ libzookeeper, protobuf-c, libevent
   ]
 }
 ```
-3.调用方(consumer)根据 group、service、version使用agent服务在注册中心查找到具体的tcp连接然后对该连接发送消息
-4.服务模块(provider)接收到消息处理完并返回消息
+3. 调用方(consumer)根据 group、service、version使用agent服务在注册中心查找到具体的tcp连接然后对该连接发送消息
+4. 服务模块(provider)接收到消息处理完并返回消息
 
 
 
